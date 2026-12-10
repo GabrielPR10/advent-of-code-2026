@@ -43,4 +43,4 @@ int main() {
     cout << "\nProducto final: " << resultado << '\n';
 
     return 0;
-}
+} 
