@@ -50,4 +50,4 @@ int main() {
     cout << "Password: " << password << '\n';
 
     return 0;
-}
+} 
