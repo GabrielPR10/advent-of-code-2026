@@ -135,4 +135,4 @@ int main() {
     cout << "ID de la luz central: " << luz_central << '\n';
 
     return 0;
-}
+} 
