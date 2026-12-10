@@ -52,4 +52,4 @@ int main() {
     cout << "Total minimo de instrucciones: " << total_instrucciones << '\n';
 
     return 0;
-}
+} 
