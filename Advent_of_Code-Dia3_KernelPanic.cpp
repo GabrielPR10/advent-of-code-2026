@@ -71,4 +71,4 @@ int main() {
     cout << "Total de cuadrados encontrados: " << total_cuadrados << '\n';
 
     return 0;
-}
+} 
