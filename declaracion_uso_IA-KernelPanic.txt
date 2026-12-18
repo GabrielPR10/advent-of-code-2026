@@ -19,6 +19,6 @@ EN CASO AFIRMATIVO:
 - Uso principal: Ayuda para organizar, estructurar y tabular correctamente el programa, resolver dudas concretas de sintaxis durante la programación y consultar cuestiones relacionadas con la aplicación de determinados métodos y técnicas de programación en partes específicas del código.
 
  
-Declaración (marca la casilla)
+Declaración (marca la casilla) 
 [X] Confirmamos que el código compila sin errores y hemos leído y respetamos 
     las condiciones del Advent of Code que es encuentran en https://adventofcode.com/2026/about 
