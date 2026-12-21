@@ -28,4 +28,4 @@ Necesita en la misma carpeta los ficheros de la práctica 3: HashTable.h, Dict.h
 
 - Ejecutar:
   ./Advent_of_Code-Dia1_KernelPanic < input.txt
-========================================================================
+======================================================================== 
