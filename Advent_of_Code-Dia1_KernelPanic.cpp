@@ -50,4 +50,4 @@ int main() {
     cout << "Resultado: " << producto << endl;
 
     return 0;
-}
+} 
