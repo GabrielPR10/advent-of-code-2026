@@ -30,4 +30,4 @@ Necesita en la misma carpeta los ficheros de la práctica 3: HashTable.h, Dict.h
 
 - Ejecutar (lee input.txt de la carpeta actual):
   ./Advent_of_Code-Dia7_KernelPanic
-========================================================================
+======================================================================== 
