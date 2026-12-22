@@ -1,0 +1,35 @@
+============================================================================
+ADVENT OF CODE 2026 - ENTREGA 1/2
+DECLARACIÓN DE AUTORÍA Y USO DE INTELIGENCIA ARTIFICIAL 
+============================================================================ 
+
+Grupo / Integrantes: KernelPanic
+
+- Adrià Hernández Ferragud (AdriaHF2005)
+- Gabriel Pérez Romero (GabrielPR10)
+- Vicente Navarro López (VicenteNavarroLopez)
+
+¿SE HA UTILIZADO IA EN ESTA ENTREGA? (Marcar una opción): 
+[ ] NO se ha utilizado ninguna herramienta de IA. 
+[X] SÍ se ha utilizado asistencia por IA. 
+ 
+EN CASO AFIRMATIVO: 
+- Herramienta(s) usada(s): Gemini, Claude y ChatGPT. 
+
+- Uso de Gemini y Claude: apoyo durante la programación para organizar y estructurar el código, resolver dudas de sintaxis y consultar cómo aplicar determinados métodos y técnicas en partes concretas de las soluciones.
+- Uso de ChatGPT: revisión final de los siete ficheros aportados, comprobación de las dependencias externas de los días 1 y 7, adaptación de ambos códigos para que sean autocontenidos sin perder las técnicas de tablas hash y árboles, revisión de la documentación y preparación de las instrucciones de compilación y ejecución. También se compilaron los tres programas con g++ y se realizaron pruebas con entradas de ejemplo.
+
+- Prompts principales utilizados:
+  1. Organización, estructura y tabulación:
+     "Ayúdame a organizar y estructurar el código, mejorando la indentación, la tabulación y la claridad, sin modificar su funcionamiento."
+
+  2. Dudas concretas de sintaxis:
+     "Explícame cómo utilizar correctamente determinadas instrucciones y estructuras del lenguaje de programación, mostrando ejemplos sencillos y aplicados al código."
+
+  3. Aplicación de métodos y técnicas en partes concretas:
+     "Ayúdame a implementar los métodos y técnicas necesarios para resolver una parte concreta del programa, explicando cómo integrarlos en el código existente."
+
+ 
+Declaración (marca la casilla)
+[X] Confirmamos que el código compila sin errores y hemos leído y respetamos 
+    las condiciones del Advent of Code que se encuentran en https://adventofcode.com/2026/about 
