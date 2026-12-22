@@ -31,4 +31,4 @@ EN CASO AFIRMATIVO:
  
 Declaración (marca la casilla)
 [X] Confirmamos que el código compila sin errores y hemos leído y respetamos 
-    las condiciones del Advent of Code que es encuentran en https://adventofcode.com/2026/about 
+    las condiciones del Advent of Code que es encuentran en https://adventofcode.com/2026/about
