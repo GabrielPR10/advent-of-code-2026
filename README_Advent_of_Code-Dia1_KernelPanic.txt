@@ -34,4 +34,4 @@ No necesita ficheros externos: utiliza únicamente la biblioteca estándar de C+
 4. MOTIVACIÓN DE LA ELECCIÓN
 ------------------------------------------------------------------------
 Elegimos este problema sobre los demás porque es el caso más limpio y directo para aplicar únicamente una tabla hash, sin mezclarlo con grafos ni recorridos como ocurría en otros días (como el 3 o el 6), lo que nos permitió centrarnos en reutilizar nuestra tabla hash.
-========================================================================
+======================================================================== 
