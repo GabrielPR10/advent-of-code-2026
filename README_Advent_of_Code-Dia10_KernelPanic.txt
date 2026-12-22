@@ -32,4 +32,4 @@ Compilador: g++
 4. MOTIVACIÓN DE LA ELECCIÓN
 ------------------------------------------------------------------------
 Elegimos este reto para grafos frente a otras opciones (como los días 3, 6 o 9) porque nos pareció el más visual e interesante para aplicar un BFS de caminos mínimos en laberintos, y además su estructura dividida en bloques nos permitió resolverlo de forma limpia y eficiente con una cola manual sin necesitar backtracking ni tablas hash adicionales.
-========================================================================
+======================================================================== 
