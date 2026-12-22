@@ -36,4 +36,4 @@ No necesita ficheros externos: utiliza únicamente la biblioteca estándar de C+
 4. MOTIVACIÓN DE LA ELECCIÓN
 ------------------------------------------------------------------------
 Nos decantamos por este problema para trabajar árboles porque, aunque ningún reto los exigía directamente, al tener como máximo dos dependencias por regla encaja de forma muy natural en un árbol binario de expresión evaluado en postorden.
-========================================================================
+======================================================================== 
